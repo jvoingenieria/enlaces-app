@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.josevicente.zonalibre",
+      "sha256_cert_fingerprints": [
+        "DA:8E:1B:8F:64:2E:71:74:79:6F:B3:A4:95:5E:29:97:4E:3F:6C:C3:56:D6:9E:A1:F4:9C:53:03:22:F6:40:7A",
+        "FC:B2:F7:36:F3:E8:17:1D:32:19:55:5C:C1:28:39:6F:A0:3D:E3:9E:2E:62:3E:BD:BC:B5:A8:12:20:E5:DD:97"
+      ]
+    }
+  }
+]
